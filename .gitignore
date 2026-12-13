@@ -1,0 +1,26 @@
+
+# React
+client/node_modules/
+client/build/
+client/.env
+client/.env.local
+
+# Spring Boot
+server/target/
+server/.env
+server/application-local.properties
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
